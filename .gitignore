@@ -1,0 +1,23 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+
+# Local state and runtime files
+*.sqlite
+*.sqlite3
+*.db
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/credentials.toml
+
+# Editors and OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
