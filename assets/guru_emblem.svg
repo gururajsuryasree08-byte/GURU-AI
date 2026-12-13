@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="GURU logo">
+  <defs>
+    <linearGradient id="guru-purple" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#23143E"/>
+      <stop offset="1" stop-color="#7046DC"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="34" fill="url(#guru-purple)"/>
+  <text x="62" y="91" text-anchor="middle" font-family="Arial, sans-serif" font-size="78" font-weight="700" fill="#fff">G</text>
+  <path d="m99 20 3.7 8.3L111 32l-8.3 3.7L99 44l-3.7-8.3L87 32l8.3-3.7L99 20Z" fill="#FFCD57"/>
+</svg>
